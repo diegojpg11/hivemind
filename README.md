@@ -2,7 +2,7 @@
 
 It started with a **hike model**: an AI that sends 3 drones to find a missing hiker.
 That led to **Hivemind**, a lineup of drones that fly with no leader, dodge
-obstacles and re-form on their own when one goes down.
+obstacles and close the gap on their own when one goes down.
 
 ## 1. The hike model (`swarm_rl/`)
 
@@ -25,7 +25,8 @@ bash stop_all.sh     # stop everything
 
 ```bash
 cd swarm_lab
-python3 hivemind_show.py   # K = knock out a drone, N = next shape, I = throw something
+python3 swarm.py            # the drone lineup dodging flying balls
+python3 swarm_knockout.py   # one drone goes down, the rest fill the gap
 ```
 
 ## Built with
