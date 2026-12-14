@@ -22,7 +22,6 @@ bash stop_all.sh     # stop everything
 
 - **`swarm.py`**: 8 drones in a line keep their spacing, pass each other and dodge flying balls.
 - **`swarm_knockout.py`**: one drone loses power and the rest spread out to fill the gap.
-- **`hivemind_show.py`**: a 12-drone light show (ring, helix, sphere, heart, wave) that re-forms when drones drop out.
 
 ```bash
 cd swarm_lab
