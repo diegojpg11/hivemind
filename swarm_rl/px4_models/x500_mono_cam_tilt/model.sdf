@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Same as PX4's x500_mono_cam_down, but the camera is mounted at the front
+  and pitched 45 degrees down (0.7854 rad) instead of 90 (straight down).
+  If you change the angle, change it in BOTH places below, and pass the
+  same angle to swarm_ai_search.py with  - -camera-tilt <degrees>.
+-->
+<sdf version='1.9'>
+  <model name='x500_mono_cam_tilt'>
+    <self_collide>false</self_collide>
+    <include merge='true'>
+      <uri>x500</uri>
+    </include>
+    <include merge='true'>
+      <uri>model://mono_cam</uri>
+      <pose>0.12 0 .05 0 0.7854 0</pose>
+      <name>mono_cam</name>
+    </include>
+    <joint name="CameraJoint" type="fixed">
+      <parent>base_link</parent>
+      <child>camera_link</child>
+      <pose relative_to="base_link">0.12 0 0.05 0 0.7854 0</pose>
+    </joint>
+  </model>
+</sdf>
