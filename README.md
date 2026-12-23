@@ -32,3 +32,7 @@ python3 swarm_knockout.py   # one drone goes down, the rest fill the gap
 ## Built with
 
 Windows 11 + WSL2 (Ubuntu 24.04) · ROS 2 Jazzy · PX4 · Gazebo Harmonic · PyTorch · Stable-Baselines3 · YOLO · PyBullet
+
+## Credits
+
+`first_flight/` and `swarm_lab/` are my own work. The search-and-rescue code in `swarm_rl/` was written with an AI coding assistant (Claude).
